@@ -1,0 +1,90 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-assoc-35-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiAssoc3510UsaEe",
+  "ontologySha256": "20f6b714bc894b7b0ca094e369ee37cf85befc91568f965d776fea169c01c7ba",
+  "ontologyMetadataSha256": "d294abe56a1f188c9f4bd9670d2b51f9d81a3075a9877c10ef1e39d3f1d2486f",
+  "sdkTreeSha256": "5845a3fbd3ca174395eb0da2ea87618ad4cd7ccccf41b5222e5183beb1319928",
+  "fileCount": 20,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "3aae37f668bb7034957f8a2dfe239c7e79d64a478bbb61e6e4fe8bbf8daf6de5"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "40bf5bddefc7e411ebf8e4074ff9c14751babda014e805781fad73195fdafb62"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "8a926ae0e13b0aa6712c5892ea6f592a9b0b9cd88ac9d7e96c702193daaf32e9"
+    },
+    {
+      "path": "sdk/ontology/actions/assertComplianceFact.ts",
+      "sha256": "d4d2fffc5c32c4256a319c99a0a769cd6aacf08be7080f0cec6efdca944d89b0"
+    },
+    {
+      "path": "sdk/ontology/actions/promoteRegulatoryRule.ts",
+      "sha256": "b8d821f7845f02af510b8faa6fc780380a1c80ecbd737711ae8e7e2ef2ccf3c3"
+    },
+    {
+      "path": "sdk/ontology/actions/publishGovernancePolicy.ts",
+      "sha256": "d3a471b61b5687b126eb6aac83768e7b8281bea73a97b9a2c0f987bc1ca6da41"
+    },
+    {
+      "path": "sdk/ontology/actions/sealAuditLedgerEntry.ts",
+      "sha256": "aa67012e4400f1de8aeb64310a0087eadbb360df6b8b84fafbf8b66cbc075d73"
+    },
+    {
+      "path": "sdk/ontology/actions/syncFederationSource.ts",
+      "sha256": "1a8156418555de7d977e6c4cb4affc47f59b423283be700243f38a009e8eec24"
+    },
+    {
+      "path": "sdk/ontology/actions/verifyComplianceFact.ts",
+      "sha256": "bd376568b702f3d0d737f1aaeed987be8a685b585e2edbbffb9596c2826c74b0"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "a0850f54f84b3334c593133914d7bd10a102315aad3b85c54d354066dc0d6b0c"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "d29b05de1030f635ded3f6bc2fd24785b728b202268129865465148e161d4593"
+    },
+    {
+      "path": "sdk/ontology/objects/AssociationMember.ts",
+      "sha256": "0f9ce1a18871c4f8c5bb8cb4adbc25bd0db4f62600d79292cfe77e3fdd79c04a"
+    },
+    {
+      "path": "sdk/ontology/objects/AuditLedgerEntry.ts",
+      "sha256": "7803d0a81cd0736df27b7a08e8ff27a971f39b6645a2977406de28f41b2fe906"
+    },
+    {
+      "path": "sdk/ontology/objects/ComplianceFact.ts",
+      "sha256": "68a7ae4fc58131b7db0548205404a28fa29e167d320ada94ba49e1c6c9e6f9cc"
+    },
+    {
+      "path": "sdk/ontology/objects/FederationSource.ts",
+      "sha256": "78aa5f1e87907b2a04ef2bdc843d05ca1524cc5f4b41b916d1c04ca6ab746341"
+    },
+    {
+      "path": "sdk/ontology/objects/GovernancePolicy.ts",
+      "sha256": "d6897374c18ce318e4fb6d402e8e806333120ad09e96e53518127f4ca5980d82"
+    },
+    {
+      "path": "sdk/ontology/objects/RegulatoryRule.ts",
+      "sha256": "c2f3a0fe5711f33f585b53bcec6a4c73d3afa2d0febf93250f58fe0b57cc3f8e"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
