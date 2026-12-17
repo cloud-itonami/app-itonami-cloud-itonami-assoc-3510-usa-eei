@@ -1,5 +1,5 @@
 export type $ExpectedClientVersion = '2.96.0';
-export const $osdkMetadata = { extraUserAgent: '@itonami/eei-electric-power-rule-catalog-osdk/1' };
+export const $osdkMetadata = { extraUserAgent: '@itonami/assoc-3510-usa-eei-osdk/1' };
 
 export const $ontologyRid = 'ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-assoc-35-v1';
 /**
